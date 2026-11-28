@@ -10,9 +10,9 @@ Right now, I’m working on an app using **Gemini Workspace** that can:
 - Translate between Telugu and English  
 
 ##  Skills
-- Python, C#, SQL  
+- Python,Rust, SQL  
 - Machine Learning  
-- Basic NLP & Image-to-Text  
+- AI Engineering  
 - Azure AI  
 
 ##  Certifications
