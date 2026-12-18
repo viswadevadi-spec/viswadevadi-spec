@@ -12,7 +12,7 @@ An AI-assisted prototype for reviewing loan and contract documents. It parses PD
 
 ## Skills
 
-- Python, Rust, C#, SQL
+- Python, SQL, Rust (Learning)
 - Machine Learning and AI Engineering
 - Azure AI
 
